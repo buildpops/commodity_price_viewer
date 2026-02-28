@@ -213,6 +213,7 @@ export default function PriceChart({ symbol, currentPrice }: PriceChartProps) {
                 fill={`url(#gradient-${symbol})`}
                 dot={false}
                 activeDot={{ r: 3, fill: chartColor, strokeWidth: 0 }}
+                isAnimationActive={false}
               />
             </AreaChart>
           </ResponsiveContainer>

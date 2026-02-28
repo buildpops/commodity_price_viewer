@@ -33,7 +33,7 @@ interface PriceCardProps {
 export default function PriceCard({ data, exchangeRate }: PriceCardProps) {
   const t = useTranslations();
   const locale = useLocale();
-  const [expanded, setExpanded] = useState(false);
+  const [expanded, setExpanded] = useState(true);
   const { meta, price } = data;
 
   const name = locale === "ko" ? meta.nameKo : meta.nameEn;
