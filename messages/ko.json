@@ -1,0 +1,37 @@
+{
+  "Header": {
+    "title": "원자재 시세",
+    "subtitle": "실시간 귀금속·산업금속·에너지 가격 정보",
+    "lastUpdated": "마지막 업데이트"
+  },
+  "Categories": {
+    "precious": "귀금속",
+    "industrial": "산업금속",
+    "energy": "에너지"
+  },
+  "Price": {
+    "current": "현재가",
+    "change": "변동",
+    "changePercent": "변동률",
+    "open": "시가",
+    "high": "고가",
+    "low": "저가",
+    "prevClose": "전일종가",
+    "weekHigh": "52주 최고",
+    "weekLow": "52주 최저",
+    "marketOpen": "시장 개장",
+    "marketClosed": "시장 마감",
+    "noData": "데이터 없음",
+    "loading": "시세 정보를 불러오는 중...",
+    "error": "데이터를 불러올 수 없습니다",
+    "retry": "다시 시도"
+  },
+  "Footer": {
+    "disclaimer": "본 시세 정보는 Yahoo Finance에서 제공하며, 실제 거래 가격과 차이가 있을 수 있습니다.",
+    "copyright": "© {year} 원자재 시세. All rights reserved."
+  },
+  "Language": {
+    "ko": "한국어",
+    "en": "English"
+  }
+}

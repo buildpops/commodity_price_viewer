@@ -1,0 +1,37 @@
+{
+  "Header": {
+    "title": "Commodity Prices",
+    "subtitle": "Real-time Precious Metals, Industrial Metals & Energy Prices",
+    "lastUpdated": "Last updated"
+  },
+  "Categories": {
+    "precious": "Precious Metals",
+    "industrial": "Industrial Metals",
+    "energy": "Energy"
+  },
+  "Price": {
+    "current": "Current",
+    "change": "Change",
+    "changePercent": "Change %",
+    "open": "Open",
+    "high": "High",
+    "low": "Low",
+    "prevClose": "Prev Close",
+    "weekHigh": "52W High",
+    "weekLow": "52W Low",
+    "marketOpen": "Market Open",
+    "marketClosed": "Market Closed",
+    "noData": "No Data",
+    "loading": "Loading prices...",
+    "error": "Failed to load data",
+    "retry": "Retry"
+  },
+  "Footer": {
+    "disclaimer": "Price data provided by Yahoo Finance. Prices may differ from actual trading prices.",
+    "copyright": "© {year} Commodity Prices. All rights reserved."
+  },
+  "Language": {
+    "ko": "한국어",
+    "en": "English"
+  }
+}
