@@ -36,3 +36,17 @@ export interface PricesResponse {
   lastUpdated: string;
   cached: boolean;
 }
+
+export interface ChartDataPoint {
+  timestamp: number;
+  close: number;
+}
+
+export type ChartPeriod = "1d" | "5d" | "1mo" | "6mo" | "1y";
+
+export interface ChartResponse {
+  symbol: string;
+  period: ChartPeriod;
+  data: ChartDataPoint[];
+  previousClose: number;
+}
